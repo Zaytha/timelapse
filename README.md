@@ -35,7 +35,7 @@ get the 3 perspective view for timelapses.
 
 # OBS Setup
 ## Output -> Recording
-![obs1.png](images\obs1.png)
+![obs1.png](images/obs1.png)
 ### Recording Settings
 **Recording Format**: Set path to this folder <br>
 **Video Encoder**: x264 <br>
@@ -48,7 +48,7 @@ get the 3 perspective view for timelapses.
 **Profile**: high <br>
 
 ## Video
-![obs2.png](images\obs2.png)
+![obs2.png](images/obs2.png)
 Set to **Common FPS Values** <br>
 **Numerator**: 1 <br>
 **Denominator**: 6 <br>
